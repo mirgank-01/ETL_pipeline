@@ -1,0 +1,27 @@
+2026-12-10 12:14:58,681 - INFO - Extract started
+2026-12-10 12:14:58,804 - INFO - Extracted: 2515 orders
+2026-12-10 12:14:58,805 - INFO - Transform started
+2026-12-10 12:14:58,905 - INFO - Transformed: 2285 rows
+2026-12-10 12:14:58,905 - INFO - Load started
+2026-12-10 12:14:59,943 - ERROR - Pipeline failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@localhost' ([Errno 11003] getaddrinfo failed)")
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-10 12:17:45,860 - INFO - Extract started
+2026-12-10 12:17:45,906 - INFO - Extracted: 2515 orders
+2026-12-10 12:17:45,906 - INFO - Transform started
+2026-12-10 12:17:45,975 - INFO - Transformed: 2285 rows
+2026-12-10 12:17:45,976 - INFO - Load started
+2026-12-10 12:17:46,386 - ERROR - Pipeline failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@localhost' ([Errno 11003] getaddrinfo failed)")
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-10 12:25:30,023 - INFO - Extract started
+2026-12-10 12:25:30,061 - INFO - Extracted: 2515 orders
+2026-12-10 12:25:30,061 - INFO - Transform started
+2026-12-10 12:25:30,123 - INFO - Transformed: 2285 rows
+2026-12-10 12:25:30,123 - INFO - Load started
+2026-12-10 12:25:30,734 - ERROR - Pipeline failed: (pymysql.err.OperationalError) (1049, "Unknown database 'olist_dw'")
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-10 12:28:26,381 - INFO - Extract started
+2026-12-10 12:28:26,422 - INFO - Extracted: 2515 orders
+2026-12-10 12:28:26,422 - INFO - Transform started
+2026-12-10 12:28:26,486 - INFO - Transformed: 2285 rows
+2026-12-10 12:28:26,486 - INFO - Load started
+2026-12-10 12:28:27,304 - INFO - Load finished successfully

@@ -1,0 +1,4 @@
+data/
+etl.log
+__pycache__/
+.env
