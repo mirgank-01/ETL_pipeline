@@ -13,6 +13,6 @@ def load(df):
         database="olist_dw",
     )
     engine = create_engine(url)
-    df.to_sql("clean_orders", engine, if_exists="replace", index=False)
+    df.to_sql("clean_orders", engine, if_exists="replace", index=False) 
 
 
