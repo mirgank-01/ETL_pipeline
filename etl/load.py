@@ -14,5 +14,3 @@ def load(df):
     )
     engine = create_engine(url)
     df.to_sql("clean_orders", engine, if_exists="replace", index=False) 
-
-
