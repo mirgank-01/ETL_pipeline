@@ -37,4 +37,4 @@ def transform(orders, items, customers):
 
     # Drop rows with missing key values
     df = df.dropna(subset=["order_delivered_customer_date", "total_price"])
-    return df 
+    return df
